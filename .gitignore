@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+vendor/
+.env
+.env.*
+.DS_Store
+/data/raw/
+/data/processed/
+/reports/
+*.duckdb
+*.duckdb.wal
