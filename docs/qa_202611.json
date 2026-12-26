@@ -1,0 +1,89 @@
+{
+  "rows": 310,
+  "latest_cny_rows": 31,
+  "latest_cny_quantity_rows": 17,
+  "employment_rows": 45,
+  "errors": [],
+  "coverage": [
+    {
+      "period": "202511",
+      "currency": "USD",
+      "rows": 31,
+      "qty_rows": 17,
+      "computed3m": 0,
+      "max_release_gap": null
+    },
+    {
+      "period": "202512",
+      "currency": "USD",
+      "rows": 31,
+      "qty_rows": 17,
+      "computed3m": 0,
+      "max_release_gap": 310.9000000001979
+    },
+    {
+      "period": "202606",
+      "currency": "USD",
+      "rows": 31,
+      "qty_rows": 17,
+      "computed3m": 0,
+      "max_release_gap": null
+    },
+    {
+      "period": "202608",
+      "currency": "USD",
+      "rows": 31,
+      "qty_rows": 17,
+      "computed3m": 0,
+      "max_release_gap": null
+    },
+    {
+      "period": "202609",
+      "currency": "CNY",
+      "rows": 31,
+      "qty_rows": 17,
+      "computed3m": 0,
+      "max_release_gap": null
+    },
+    {
+      "period": "202609",
+      "currency": "USD",
+      "rows": 31,
+      "qty_rows": 17,
+      "computed3m": 0,
+      "max_release_gap": 336.0999999999767
+    },
+    {
+      "period": "202610",
+      "currency": "CNY",
+      "rows": 31,
+      "qty_rows": 17,
+      "computed3m": 0,
+      "max_release_gap": 13.900000000000375
+    },
+    {
+      "period": "202610",
+      "currency": "USD",
+      "rows": 31,
+      "qty_rows": 17,
+      "computed3m": 0,
+      "max_release_gap": 205.8999999999969
+    },
+    {
+      "period": "202611",
+      "currency": "CNY",
+      "rows": 31,
+      "qty_rows": 17,
+      "computed3m": 0,
+      "max_release_gap": 30.400000000005093
+    },
+    {
+      "period": "202611",
+      "currency": "USD",
+      "rows": 31,
+      "qty_rows": 17,
+      "computed3m": 31,
+      "max_release_gap": 439.5999999999185
+    }
+  ]
+}
